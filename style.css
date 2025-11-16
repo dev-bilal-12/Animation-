@@ -1,0 +1,23 @@
+body {
+    background: #058c4d;
+}
+
+.circle {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(6, 16, 77);
+    border-radius: 50%;
+    position: relative;
+    top: 40%;
+    animation: move 4s linear infinite;
+}
+
+@keyframes move {
+    0% { left: 0; }
+    100% { left: 100%; }
+}
+.circle:hover {
+    animation-play-state: paused;
+   background-color: rgb(50, 167, 194);
+   align-items: center;
+}
